@@ -9,7 +9,7 @@ namespace scenario_11
             Console.WriteLine("INSERISCI QUANTI NUMERI DEVE ESSERE LA SEQUENZA");
             int Nnum = Convert.ToInt32(Console.ReadLine());
 
-            int maxPari1=0, maxPari2=0,maxDispari1=0,maxDispari2=0,maxomma;
+            int maxPari1=0, maxPari2=0,maxDispari1=0,maxDispari2=0,maxSomma;
 
             for (int i = 0; i < Nnum; i++)
             {
